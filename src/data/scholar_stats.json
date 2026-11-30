@@ -1,7 +1,7 @@
 {
   "citations": {
-    "all": 10038,
-    "since_recent": 5123
+    "all": 10050,
+    "since_recent": 5137
   },
   "h_index": {
     "all": 51,
@@ -46,7 +46,7 @@
     },
     {
       "year": 2013,
-      "citations": 307
+      "citations": 306
     },
     {
       "year": 2014,
@@ -54,7 +54,7 @@
     },
     {
       "year": 2015,
-      "citations": 461
+      "citations": 460
     },
     {
       "year": 2016,
@@ -62,11 +62,11 @@
     },
     {
       "year": 2017,
-      "citations": 374
+      "citations": 376
     },
     {
       "year": 2018,
-      "citations": 444
+      "citations": 443
     },
     {
       "year": 2019,
@@ -74,11 +74,11 @@
     },
     {
       "year": 2020,
-      "citations": 715
+      "citations": 714
     },
     {
       "year": 2021,
-      "citations": 797
+      "citations": 798
     },
     {
       "year": 2022,
@@ -90,18 +90,18 @@
     },
     {
       "year": 2024,
-      "citations": 868
+      "citations": 869
     },
     {
       "year": 2025,
-      "citations": 958
+      "citations": 959
     },
     {
       "year": 2026,
-      "citations": 609
+      "citations": 618
     }
   ],
-  "last_synced": "2026-11-25 07:30 UTC",
+  "last_synced": "2026-11-30 06:55 UTC",
   "scholar_url": "https://scholar.google.com/citations?user=M8tgU-wAAAAJ&hl=en",
   "total_publications": 440
 }
