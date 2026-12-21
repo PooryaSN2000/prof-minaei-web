@@ -194,14 +194,14 @@
   {
     "id": "pub-017",
     "title": "Domain Ontology Modeling in the Digital Archive of the Islamic Revolution Document Center: A Hybrid Approach of Text Analysis and Ontology Reuse",
-    "authors": "N Naghshineh, AE Saray, B Minaei-Bidgoli, A Shabani",
-    "venue": "ماظن و شناد یبایزاب ییانعم یاه, 29, 2026‎",
-    "year": 2026,
+    "authors": "N Naghshineh, A Entehaei Saray, B Minaei-Bidgoli, A Shabani",
+    "venue": "Knowledge Retrieval and Semantic Systems, 2025",
+    "year": 2025,
     "category": "Knowledge Graphs & Semantic Web",
     "citations": 0,
     "scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:YTuZlYwrTOUC",
     "citations_link": "",
-    "bibtex": "@article{minaei2026naghshineh_domain,\n  title = {{Domain Ontology Modeling in the Digital Archive of the Islamic Revolution Document Center: A Hybrid Approach of Text Analysis and Ontology Reuse}},\n  author = {N Naghshineh and AE Saray and B Minaei-Bidgoli and A Shabani},\n  journal = {ماظن و شناد یبایزاب ییانعم یاه, 29, 2026‎},\n  year = {2026},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:YTuZlYwrTOUC},\n}"
+    "bibtex": "@article{minaei2025naghshineh_domain,\n  title = {{Domain Ontology Modeling in the Digital Archive of the Islamic Revolution Document Center: A Hybrid Approach of Text Analysis and Ontology Reuse}},\n  author = {N Naghshineh and A Entehaei Saray and B Minaei-Bidgoli and A Shabani},\n  journal = {Knowledge Retrieval and Semantic Systems, 2025},\n  year = {2025},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:YTuZlYwrTOUC},\n}"
   },
   {
     "id": "pub-018",
@@ -447,13 +447,13 @@
     "id": "pub-039",
     "title": "Noor-stem v. 1 A Benchmark Dataset for Evaluating the Arabic Stemmers",
     "authors": "A Al-Aswad, B Minaei-Bidgoli, ME Shenassa, SA Hossayni, H Seryani",
-    "venue": "Jsdp 21 (1), 101-112, 2024",
+    "venue": "Signal and Data Processing 21 (1), 101-112, 2024",
     "year": 2024,
     "category": "NLP & Large Language Models",
     "citations": 1,
     "scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:eGYfIraVYiQC",
     "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17090899776900157272",
-    "bibtex": "@article{minaei2024alaswad_noor,\n  title = {{Noor-stem v. 1 A Benchmark Dataset for Evaluating the Arabic Stemmers}},\n  author = {A Al-Aswad and B Minaei-Bidgoli and ME Shenassa and SA Hossayni and H Seryani},\n  journal = {Jsdp 21 (1), 101-112, 2024},\n  year = {2024},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:eGYfIraVYiQC},\n}"
+    "bibtex": "@article{minaei2024alaswad_noor,\n  title = {{Noor-stem v. 1 A Benchmark Dataset for Evaluating the Arabic Stemmers}},\n  author = {A Al-Aswad and B Minaei-Bidgoli and ME Shenassa and SA Hossayni and H Seryani},\n  journal = {Signal and Data Processing 21 (1), 101-112, 2024},\n  year = {2024},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:eGYfIraVYiQC},\n}"
   },
   {
     "id": "pub-040",
@@ -558,7 +558,7 @@
     "venue": "Multimedia Tools and Applications 83 (6), 15985-16018, 2024",
     "year": 2024,
     "category": "Recommender Systems & Data Mining",
-    "citations": 18,
+    "citations": 17,
     "scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:jSAVyFp_754C",
     "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2575496546141633925",
     "bibtex": "@article{minaei2024bahrani_a,\n  title = {{A hybrid semantic recommender system enriched with an imputation method}},\n  author = {P Bahrani and B Minaei-Bidgoli and H Parvin and M Mirzarezaee and A Keshavarz},\n  journal = {Multimedia Tools and Applications 83 (6), 15985-16018, 2024},\n  year = {2024},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:jSAVyFp_754C},\n}"
@@ -690,7 +690,7 @@
     "venue": "BMC public health 23 (1), 788, 2023",
     "year": 2023,
     "category": "Recommender Systems & Data Mining",
-    "citations": 31,
+    "citations": 32,
     "scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:TlpoogIpr_IC",
     "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9267072263212877262",
     "bibtex": "@article{minaei2023momahhed_k,\n  title = {{K-means clustering of outpatient prescription claims for health insureds in Iran}},\n  author = {SS Momahhed and S Emamgholipour Sefiddashti and B Minaei and Z Shahali},\n  journal = {BMC public health 23 (1), 788, 2023},\n  year = {2023},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:TlpoogIpr_IC},\n}"
@@ -906,7 +906,7 @@
     "venue": "IEEE Transactions on Affective Computing 14 (4), 2787-2795, 2022",
     "year": 2022,
     "category": "NLP & Large Language Models",
-    "citations": 27,
+    "citations": 29,
     "scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:5bg8sr1QxYwC",
     "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10435252930515801185",
     "bibtex": "@article{minaei2022ataei_pars,\n  title = {{Pars-off: a benchmark for offensive language detection on farsi social media}},\n  author = {TS Ataei and K Darvishi and S Javdan and A Pourdabiri and B Minaei-Bidgoli and ...},\n  journal = {IEEE Transactions on Affective Computing 14 (4), 2787-2795, 2022},\n  year = {2022},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:5bg8sr1QxYwC},\n}"
@@ -1170,7 +1170,7 @@
     "venue": "Technology in Society 67, 101728, 2021",
     "year": 2021,
     "category": "Artificial Intelligence & Software Engineering",
-    "citations": 245,
+    "citations": 246,
     "scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:q-HalDI95KYC",
     "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2037180931178177019",
     "bibtex": "@article{minaei2021abumalloh_the,\n  title = {{The impact of coronavirus pandemic (COVID-19) on education: The role of virtual and remote laboratories in education}},\n  author = {RA Abumalloh and S Asadi and M Nilashi and B Minaei-Bidgoli and FK Nayer and S Samad and ...},\n  journal = {Technology in Society 67, 101728, 2021},\n  year = {2021},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:q-HalDI95KYC},\n}"
@@ -1182,7 +1182,7 @@
     "venue": "Telematics and Informatics 64, 101693, 2021",
     "year": 2021,
     "category": "Recommender Systems & Data Mining",
-    "citations": 141,
+    "citations": 140,
     "scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:WC9gN4BGCRcC",
     "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14550808107185492840",
     "bibtex": "@article{minaei2021nilashi_what,\n  title = {{What is the impact of service quality on customers’ satisfaction during COVID-19 outbreak? New findings from online reviews analysis}},\n  author = {M Nilashi and RA Abumalloh and A Alghamdi and B Minaei-Bidgoli and AA Alsulami and ...},\n  journal = {Telematics and Informatics 64, 101693, 2021},\n  year = {2021},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:WC9gN4BGCRcC},\n}"
@@ -1206,7 +1206,7 @@
     "venue": "Arabian Journal for Science and Engineering 46 (9), 8697-8709, 2021",
     "year": 2021,
     "category": "Recommender Systems & Data Mining",
-    "citations": 41,
+    "citations": 42,
     "scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:jU7OWUQzBzMC",
     "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4555486398814902215",
     "bibtex": "@article{minaei2021nilashi_online,\n  title = {{Online reviews analysis for customer segmentation through dimensionality reduction and deep learning techniques}},\n  author = {M Nilashi and S Samad and B Minaei-Bidgoli and F Ghabban and E Supriyanto‬},\n  journal = {Arabian Journal for Science and Engineering 46 (9), 8697-8709, 2021},\n  year = {2021},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:jU7OWUQzBzMC},\n}"
@@ -1254,7 +1254,7 @@
     "venue": "Telematics and Informatics 61, 101597, 2021",
     "year": 2021,
     "category": "Recommender Systems & Data Mining",
-    "citations": 112,
+    "citations": 114,
     "scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:PYBJJbyH-FwC",
     "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4739742609689730245",
     "bibtex": "@article{minaei2021nilashi_recommendation,\n  title = {{Recommendation agents and information sharing through social media for coronavirus outbreak}},\n  author = {M Nilashi and S Asadi and B Minaei-Bidgoli and RA Abumalloh and S Samad and ...},\n  journal = {Telematics and Informatics 61, 101597, 2021},\n  year = {2021},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:PYBJJbyH-FwC},\n}"
@@ -1566,7 +1566,7 @@
     "venue": "Artificial intelligence review 53 (6), 3947-3986, 2020",
     "year": 2020,
     "category": "Artificial Intelligence & Software Engineering",
-    "citations": 500,
+    "citations": 502,
     "scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:ZzlSgRqYykMC",
     "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7317233617745360042",
     "bibtex": "@article{minaei2020moradi_a,\n  title = {{A survey of regularization strategies for deep models: R. Moradi et al.}},\n  author = {R Moradi and R Berangi and B Minaei},\n  journal = {Artificial intelligence review 53 (6), 3947-3986, 2020},\n  year = {2020},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:ZzlSgRqYykMC},\n}"
@@ -1578,7 +1578,7 @@
     "venue": "Ieee Access 8, 140008-140018, 2020",
     "year": 2020,
     "category": "Artificial Intelligence & Software Engineering",
-    "citations": 136,
+    "citations": 137,
     "scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:zCSUwVk65WsC",
     "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6383854340047126352",
     "bibtex": "@article{minaei2020rahman_distblockbuilding,\n  title = {{Distblockbuilding: A distributed blockchain-based sdn-iot network for smart building management}},\n  author = {A Rahman and MK Nasir and Z Rahman and A Mosavi and B Minaei-Bidgoli},\n  journal = {Ieee Access 8, 140008-140018, 2020},\n  year = {2020},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:zCSUwVk65WsC},\n}"
@@ -1638,7 +1638,7 @@
     "venue": "Journal of Intelligent & Fuzzy Systems 38 (4), 4471-4483, 2020",
     "year": 2020,
     "category": "Artificial Intelligence & Software Engineering",
-    "citations": 25,
+    "citations": 26,
     "scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:Ak0FvsSvgGUC",
     "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14243355607326591508",
     "bibtex": "@article{minaei2020bahrani_user,\n  title = {{User and item profile expansion for dealing with cold start problem}},\n  author = {P Bahrani and B Minaei-Bidgoli and H Parvin and M Mirzarezaee and A Keshavarz and ...},\n  journal = {Journal of Intelligent & Fuzzy Systems 38 (4), 4471-4483, 2020},\n  year = {2020},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:Ak0FvsSvgGUC},\n}"
@@ -1698,7 +1698,7 @@
     "venue": "Iranian Journal of Information Processing and Management 35 (2), 425-462, 2020",
     "year": 2020,
     "category": "NLP & Large Language Models",
-    "citations": 5,
+    "citations": 4,
     "scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:wKETBy42zhYC",
     "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5513305768194998668",
     "bibtex": "@article{minaei2020sajadi_the,\n  title = {{The Architecture of Farsi Knowledge Graph System}},\n  author = {MB Sajadi and B Minaei Bidgoli},\n  journal = {Iranian Journal of Information Processing and Management 35 (2), 425-462, 2020},\n  year = {2020},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:wKETBy42zhYC},\n}"
@@ -1806,7 +1806,7 @@
     "venue": "Semantic Web 10 (6), 1169-1196, 2019",
     "year": 2019,
     "category": "NLP & Large Language Models",
-    "citations": 37,
+    "citations": 35,
     "scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:86PQX7AUzd4C",
     "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=283078054634678871",
     "bibtex": "@article{minaei2019asgaribidhendi_farsbase,\n  title = {{Farsbase: The persian knowledge graph}},\n  author = {M Asgari-Bidhendi and A Hadian and B Minaei-Bidgoli},\n  journal = {Semantic Web 10 (6), 1169-1196, 2019},\n  year = {2019},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:86PQX7AUzd4C},\n}"
@@ -2173,18 +2173,6 @@
   },
   {
     "id": "pub-188",
-    "title": "A Novel Feature Selection Method in the Categorization of Imbalanced Textual Data.",
-    "authors": "J Pouramini, B Minaei-Bidgoli, M Esmaeili",
-    "venue": "KSII Trans. Internet Inf. Syst. 12 (8), 3725-3748, 2018",
-    "year": 2018,
-    "category": "Recommender Systems & Data Mining",
-    "citations": 7,
-    "scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:anf4URPfarAC",
-    "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13286230442991600534",
-    "bibtex": "@article{minaei2018pouramini_a,\n  title = {{A Novel Feature Selection Method in the Categorization of Imbalanced Textual Data.}},\n  author = {J Pouramini and B Minaei-Bidgoli and M Esmaeili},\n  journal = {KSII Trans. Internet Inf. Syst. 12 (8), 3725-3748, 2018},\n  year = {2018},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:anf4URPfarAC},\n}"
-  },
-  {
-    "id": "pub-189",
     "title": "Prediction of Stock Market Behavior Based on Artificial Neural Networks through Intelligent Ensemble Learning Approach",
     "authors": "MT Faghihi Nezhad, B Minaei",
     "venue": "Industrial Management Journal 10 (2), 315-334, 2018",
@@ -2196,7 +2184,7 @@
     "bibtex": "@article{minaei2018nezhad_prediction,\n  title = {{Prediction of Stock Market Behavior Based on Artificial Neural Networks through Intelligent Ensemble Learning Approach}},\n  author = {MT Faghihi Nezhad and B Minaei},\n  journal = {Industrial Management Journal 10 (2), 315-334, 2018},\n  year = {2018},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:_FM0Bhl9EiAC},\n}"
   },
   {
-    "id": "pub-190",
+    "id": "pub-189",
     "title": "EMRP: Evolutionary-based multi-hop routing protocol for wireless body area networks",
     "authors": "H Esmaeili, B Minaei-Bidgoli",
     "venue": "AEU - International Journal of Electronics and Communication 93, 63-74, 2018",
@@ -2208,7 +2196,7 @@
     "bibtex": "@article{minaei2018esmaeili_emrp,\n  title = {{EMRP: Evolutionary-based multi-hop routing protocol for wireless body area networks}},\n  author = {H Esmaeili and B Minaei-Bidgoli},\n  journal = {AEU - International Journal of Electronics and Communication 93, 63-74, 2018},\n  year = {2018},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:rmuvC79q63oC},\n}"
   },
   {
-    "id": "pub-191",
+    "id": "pub-190",
     "title": "Factors affecting acceptance of mobile library Applications: structural equation model.",
     "authors": "H Rafique, F Anwer, A Shamim, B Minaei-Bidgoli, MA Qureshi, ...",
     "venue": "Libri: International Journal of Libraries & Information Services 68 (2), 99, 2018",
@@ -2220,7 +2208,7 @@
     "bibtex": "@article{minaei2018rafique_factors,\n  title = {{Factors affecting acceptance of mobile library Applications: structural equation model.}},\n  author = {H Rafique and F Anwer and A Shamim and B Minaei-Bidgoli and MA Qureshi and ...},\n  journal = {Libri: International Journal of Libraries & Information Services 68 (2), 99, 2018},\n  year = {2018},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:hCrLmN-GePgC},\n}"
   },
   {
-    "id": "pub-192",
+    "id": "pub-191",
     "title": "Estimator learning automata for feature subset selection in high‐dimensional spaces, case study: Email spam detection",
     "authors": "SH Seyyedi, B Minaei‐Bidgoli",
     "venue": "International Journal of Communication Systems 31 (8), e3541, 2018",
@@ -2232,7 +2220,7 @@
     "bibtex": "@article{minaei2018seyyedi_estimator,\n  title = {{Estimator learning automata for feature subset selection in high‐dimensional spaces, case study: Email spam detection}},\n  author = {SH Seyyedi and B Minaei‐Bidgoli},\n  journal = {International Journal of Communication Systems 31 (8), e3541, 2018},\n  year = {2018},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:foquWX3nUaYC},\n}"
   },
   {
-    "id": "pub-193",
+    "id": "pub-192",
     "title": "Design and implementation of a web-based fuzzy expert system for diagnosing depressive disorder",
     "authors": "HA Mohammadi Motlagh, B Minaei Bidgoli, AA Parvizi Fard",
     "venue": "Applied Intelligence 48 (5), 1302-1313, 2018",
@@ -2244,7 +2232,7 @@
     "bibtex": "@article{minaei2018motlagh_design,\n  title = {{Design and implementation of a web-based fuzzy expert system for diagnosing depressive disorder}},\n  author = {HA Mohammadi Motlagh and B Minaei Bidgoli and AA Parvizi Fard},\n  journal = {Applied Intelligence 48 (5), 1302-1313, 2018},\n  year = {2018},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:MAUkC_7iAq8C},\n}"
   },
   {
-    "id": "pub-194",
+    "id": "pub-193",
     "title": "The beneficial or harmful effects of computer game stress on cognitive functions of players",
     "authors": "H Aliyari, H Sahraei, MR Daliri, B Minaei-Bidgoli, M Kazemi, H Agaei, ...",
     "venue": "Basic and clinical neuroscience 9 (3), 177, 2018",
@@ -2256,7 +2244,7 @@
     "bibtex": "@article{minaei2018aliyari_the,\n  title = {{The beneficial or harmful effects of computer game stress on cognitive functions of players}},\n  author = {H Aliyari and H Sahraei and MR Daliri and B Minaei-Bidgoli and M Kazemi and H Agaei and ...},\n  journal = {Basic and clinical neuroscience 9 (3), 177, 2018},\n  year = {2018},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:FPJr55Dyh1AC},\n}"
   },
   {
-    "id": "pub-195",
+    "id": "pub-194",
     "title": "Ontological mobihealth system",
     "authors": "N Khozouie, F Fotouhi-Ghazvini, B Minaei-Bidgoli",
     "venue": "Indonesian Journal of Electrical Engineering and Computer Science 10 (1 …, 2018",
@@ -2268,7 +2256,7 @@
     "bibtex": "@article{minaei2018khozouie_ontological,\n  title = {{Ontological mobihealth system}},\n  author = {N Khozouie and F Fotouhi-Ghazvini and B Minaei-Bidgoli},\n  journal = {Indonesian Journal of Electrical Engineering and Computer Science 10 (1 …, 2018},\n  year = {2018},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:ruyezt5ZtCIC},\n}"
   },
   {
-    "id": "pub-196",
+    "id": "pub-195",
     "title": "Cloud Service Selection based on the Credibility persistency of Users’ Feedbacks",
     "authors": "MJ Salehi, M Ashtiani, B Minaei Bidgoli",
     "venue": "Journal of Soft Computing and Information Technology 7 (1), 29-41, 2018",
@@ -2278,6 +2266,18 @@
     "scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:O0nohqN1r9EC",
     "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=872437853097583239",
     "bibtex": "@article{minaei2018salehi_cloud,\n  title = {{Cloud Service Selection based on the Credibility persistency of Users’ Feedbacks}},\n  author = {MJ Salehi and M Ashtiani and B Minaei Bidgoli},\n  journal = {Journal of Soft Computing and Information Technology 7 (1), 29-41, 2018},\n  year = {2018},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:O0nohqN1r9EC},\n}"
+  },
+  {
+    "id": "pub-196",
+    "title": "A novel feature selection method in the categorization of imbalanced textual data",
+    "authors": "J Pouramini, B Minaei-Bidgoli, M Esmaeili",
+    "venue": "KSII Transactions on Internet and Information Systems (TIIS) 12 (8), 3725-3748, 2018",
+    "year": 2018,
+    "category": "Recommender Systems & Data Mining",
+    "citations": 7,
+    "scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:anf4URPfarAC",
+    "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13286230442991600534",
+    "bibtex": "@article{minaei2018pouramini_a,\n  title = {{A novel feature selection method in the categorization of imbalanced textual data}},\n  author = {J Pouramini and B Minaei-Bidgoli and M Esmaeili},\n  journal = {KSII Transactions on Internet and Information Systems (TIIS) 12 (8), 3725-3748, 2018},\n  year = {2018},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:anf4URPfarAC},\n}"
   },
   {
     "id": "pub-197",
@@ -2298,7 +2298,7 @@
     "venue": "Engineering Applications of Computational Fluid Mechanics 12 (1), 506-516, 2018",
     "year": 2018,
     "category": "Artificial Intelligence & Software Engineering",
-    "citations": 59,
+    "citations": 60,
     "scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:edDO8Oi4QzsC",
     "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4983630119214917300",
     "bibtex": "@article{minaei2018kazemi_novel,\n  title = {{Novel genetic-based negative correlation learning for estimating soil temperature}},\n  author = {SMR Kazemi and B Minaei Bidgoli and S Shamshirband and SM Karimi and ...},\n  journal = {Engineering Applications of Computational Fluid Mechanics 12 (1), 506-516, 2018},\n  year = {2018},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:edDO8Oi4QzsC},\n}"
@@ -2310,7 +2310,7 @@
     "venue": "Engineering Applications of Computational Fluid Mechanics 12 (1), 438-458, 2018",
     "year": 2018,
     "category": "Artificial Intelligence & Software Engineering",
-    "citations": 281,
+    "citations": 282,
     "scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:Ug5p-4gJ2f0C",
     "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10145860329260656879,7613948560821985504",
     "bibtex": "@article{minaei2018ardabili_computational,\n  title = {{Computational intelligence approach for modeling hydrogen production: A review}},\n  author = {S Faizollahzadeh Ardabili and B Najafi and S Shamshirband and B Minaei Bidgoli and ...},\n  journal = {Engineering Applications of Computational Fluid Mechanics 12 (1), 438-458, 2018},\n  year = {2018},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:Ug5p-4gJ2f0C},\n}"
@@ -2610,7 +2610,7 @@
     "venue": "International journal of health policy and management 5 (3), 165, 2015",
     "year": 2015,
     "category": "Recommender Systems & Data Mining",
-    "citations": 105,
+    "citations": 106,
     "scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:j8SEvjWlNXcC",
     "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5443722979388233000",
     "bibtex": "@article{minaei2015joudaki_improving,\n  title = {{Improving fraud and abuse detection in general physician claims: a data mining study}},\n  author = {H Joudaki and A Rashidian and B Minaei-Bidgoli and M Mahmoodi and B Geraili and ...},\n  journal = {International journal of health policy and management 5 (3), 165, 2015},\n  year = {2015},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:j8SEvjWlNXcC},\n}"
@@ -2814,7 +2814,7 @@
     "venue": "Journal of Loss Prevention in the Process Industries 32, 443-453, 2014",
     "year": 2014,
     "category": "Recommender Systems & Data Mining",
-    "citations": 53,
+    "citations": 54,
     "scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:N5tVd3kTz84C",
     "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1269888041146213872",
     "bibtex": "@article{minaei2014hajakbari_a,\n  title = {{A new scoring system for assessing the risk of occupational accidents: A case study using data mining techniques with Iran's Ministry of Labor data}},\n  author = {MS Hajakbari and B Minaei-Bidgoli},\n  journal = {Journal of Loss Prevention in the Process Industries 32, 443-453, 2014},\n  year = {2014},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:N5tVd3kTz84C},\n}"
@@ -4386,7 +4386,7 @@
     "venue": "J. Convergence Inf. Technol. 4 (3), 94-102, 2009",
     "year": 2009,
     "category": "Artificial Intelligence & Software Engineering",
-    "citations": 185,
+    "citations": 186,
     "scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:8k81kl-MbHgC",
     "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4795908711504159596",
     "bibtex": "@article{minaei2009entezarimaleki_comparison,\n  title = {{Comparison of classification methods based on the type of attributes and sample size.}},\n  author = {R Entezari-Maleki and A Rezaei and B Minaei-Bidgoli},\n  journal = {J. Convergence Inf. Technol. 4 (3), 94-102, 2009},\n  year = {2009},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:8k81kl-MbHgC},\n}"
@@ -4974,7 +4974,7 @@
     "venue": "IC-AI, 939-945, 2004",
     "year": 2004,
     "category": "Recommender Systems & Data Mining",
-    "citations": 107,
+    "citations": 108,
     "scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:2osOgNQ5qMEC",
     "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3647441089606692307",
     "bibtex": "@article{minaei2004minaeibidgoli_a,\n  title = {{A comparison of resampling methods for clustering ensembles.}},\n  author = {B Minaei-Bidgoli and AP Topchy and WF Punch},\n  journal = {IC-AI, 939-945, 2004},\n  year = {2004},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:2osOgNQ5qMEC},\n}"
@@ -5010,7 +5010,7 @@
     "venue": "Proceedings of ASEE/IEEE Frontiers in education conference, Boulder, CO: IEEE, 2003",
     "year": 2003,
     "category": "Educational Data Mining & Learning Analytics",
-    "citations": 168,
+    "citations": 169,
     "scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:unp9ATQDT5gC",
     "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15560530050807700591",
     "bibtex": "@article{minaei2003minaeibidgoli_predicting,\n  title = {{Predicting student performance: an application of data mining methods with the educational web-based system LON-CAPA}},\n  author = {B Minaei-Bidgoli and DA Kashy and G Kortemeyer and WF Punch},\n  journal = {Proceedings of ASEE/IEEE Frontiers in education conference, Boulder, CO: IEEE, 2003},\n  year = {2003},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:unp9ATQDT5gC},\n}"
@@ -5022,7 +5022,7 @@
     "venue": "33rd Annual Frontiers in Education, 2003. FIE 2003. 1, T2A-13, 2003",
     "year": 2003,
     "category": "Educational Data Mining & Learning Analytics",
-    "citations": 459,
+    "citations": 460,
     "scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:d1gkVwhDpl0C",
     "citations_link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13934965733938674111",
     "bibtex": "@article{minaei2003minaeibidgoli_predicting,\n  title = {{Predicting student performance: an application of data mining methods with an educational web-based system}},\n  author = {B Minaei-Bidgoli and DA Kashy and G Kortemeyer and WF Punch},\n  journal = {33rd Annual Frontiers in Education, 2003. FIE 2003. 1, T2A-13, 2003},\n  year = {2003},\n  url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=M8tgU-wAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=M8tgU-wAAAAJ:d1gkVwhDpl0C},\n}"
