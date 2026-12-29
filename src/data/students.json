@@ -81,16 +81,6 @@
       "linkedin": ""
     },
     {
-      "name": "Fatemeh Sotoudeh",
-      "degree": "M.Sc. Student",
-      "program": "Software Engineering",
-      "year": "Entering 1402 (2023)",
-      "mentor": "Dr. Khademi & Prof. Minaei",
-      "topic": "Improving Document Retrieval Based on Query-Document Matching using Keyphrases and Embeddings",
-      "image": "",
-      "linkedin": "https://www.linkedin.com/in/fatemeh-sotudeh-a2224b383/"
-    },
-    {
       "name": "Negin Karimi",
       "degree": "M.Sc. Student",
       "program": "Software Engineering",
@@ -401,6 +391,16 @@
       "topic": "Improving Reasoning in Large Language Models Using Prompt Engineering or Model Tuning Methods",
       "image": "./images/people/arefe_rajabian.jpg",
       "linkedin": "https://www.linkedin.com/in/arefe-rajabian-43aa41178/"
+    },
+    {
+      "name": "Fatemeh Sotoudeh",
+      "degree": "M.Sc. (Defended)",
+      "program": "Software Engineering",
+      "year": "Entering 1402 (Defended Dec 2026)",
+      "mentor": "Dr. Khademi & Prof. Minaei",
+      "topic": "Improving Document Retrieval Based on Query-Document Matching using Keyphrases and Embeddings",
+      "image": "",
+      "linkedin": "https://www.linkedin.com/in/fatemeh-sotudeh-a2224b383/"
     },
     {
       "name": "Mohammad Qafqazian",
@@ -1139,16 +1139,6 @@
     }
   ],
   "msc": [
-    {
-      "name": "Fatemeh Sotoudeh",
-      "degree": "M.Sc. Student",
-      "program": "Software Engineering",
-      "year": "2023 (1402)",
-      "mentor": "Dr. Khademi & Prof. Minaei",
-      "topic": "Improving Document Retrieval Based on Query-Document Matching using Keyphrases and Embeddings",
-      "image": "",
-      "linkedin": ""
-    },
     {
       "name": "Negin Karimi",
       "degree": "M.Sc. Student",
